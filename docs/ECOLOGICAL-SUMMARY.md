@@ -12,6 +12,70 @@ The settlement is organized into overlapping **relational zones**. Each zone is 
 
 ---
 
+## Zone Diagram
+
+```mermaid
+graph TB
+    subgraph SETTLEMENT["Dome-World Settlement"]
+        direction TB
+
+        subgraph CANOPY["Canopy & Mid-story"]
+            SPIDER["🕷️ Spiders<br/>insect filtration<br/>web density as telemetry"]
+            SQUIRREL["🐿️ Squirrels<br/>living banks<br/>seed dispersal & caching"]
+        end
+
+        subgraph EDGE["Home-hill Edges & Atriums"]
+            CAT["🐱 Cats<br/>soft predation<br/>edge hunting only"]
+        end
+
+        subgraph GROUND["Ground Level & Meadows"]
+            DOG["🐕 Dogs<br/>perimeter awareness<br/>acoustic telemetry"]
+            BEE["🐝 Bees<br/>pollination corridors<br/>nectar economy"]
+        end
+
+        subgraph INFRA["Shared Infrastructure"]
+            WATER["💧 Water Batteries<br/>& Lazy Rivers"]
+            THERMAL["🌡️ Thermal Hemispheres<br/>hõt / cōl"]
+            PLAY["🤸 Play-Energy Linkages"]
+        end
+    end
+
+    %% Zone groupings
+    CAT -.->|Cat // Squirrel // Spider Zone<br/>patient accumulation| SQUIRREL
+    SQUIRREL -.-> SPIDER
+    CAT -.-> SPIDER
+
+    DOG -.->|Dog // Bee Zone<br/>circulation & greeting| BEE
+
+    %% Flows
+    WATER --> SQUIRREL
+    WATER --> BEE
+    THERMAL --> SPIDER
+    THERMAL --> SQUIRREL
+    PLAY --> WATER
+
+    %% Banking relationship
+    SQUIRREL -->|mutual banking<br/>shared withdrawals| HUMANS["👥 Residents"]
+    HUMANS -->|observation points<br/>partial harvest agreements| SQUIRREL
+
+    classDef zone fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px
+    classDef partner fill:#fff8e1,stroke:#f9a825,stroke-width:1px
+    classDef infra fill:#e3f2fd,stroke:#1565c0,stroke-width:1px
+    classDef human fill:#fce4ec,stroke:#c2185b,stroke-width:1px
+
+    class CAT,SQUIRREL,SPIDER,DOG,BEE partner
+    class WATER,THERMAL,PLAY infra
+    class HUMANS human
+```
+
+**Reading the diagram**
+
+- **Cat // Squirrel // Spider Zone** (upper layer): quiet, vertical, patient accumulation. Cats stay at the edges; squirrels bank; spiders filter.
+- **Dog // Bee Zone** (ground layer): kinetic, public, circulation and greeting. Dogs provide acoustic awareness; bees move pollen and nectar.
+- Supporting flows (water, thermal gradients, play-energy) nourish both zones without mechanical intrusion into the banking corridors.
+
+---
+
 ## The Squirrel Banking System
 
 Squirrels are the primary **living banks** of Dome-World.
