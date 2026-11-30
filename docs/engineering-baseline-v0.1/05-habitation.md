@@ -1,0 +1,7 @@
+# 05 — Acoustic mercy and habitation
+
+(D) Privacy is afforded by acoustic mercy and nested rooms. Functional spaces are distributed like a garden, with earth bowls, curved paths, wool screens, vegetation and water curtains. The bed-room is a communal quilted bowl with three rising sleeping shelves connected by gentle ramps; wind-closet surrounds part of the bowl. The salad-room mediates between communal and household conditions. Sun Time and Shadow Time describe daily light/dark conditions; architecture should support gradual waking and rest.
+
+(A) Nested boundaries should provide choices: social participation, visual retreat, quiet retreat and genuinely private conversation. Water sound can mask speech but can also disturb sleep; it does not guarantee confidentiality. Wool absorption reduces reverberation but lightweight screens alone do not block speech. Use mass, sealed partitions where needed, separated paths and vibration isolation. Provide individual sleeping/privacy options and accessible independent exit routes.
+
+(T) Measure background LAeq, maximum events, reverberation time and speech intelligibility between zones with pumps on/off. Establish targets with an acoustician and residents, including sensory-sensitive users. Measure illuminance, glare, temperature, RH, CO₂ and ventilation in sleeping zones. Evaluate fall risks, mattress hygiene, fire detection, evacuation and child safety. Assess sleep and comfort outcomes with consent; architectural prevention of psychiatric distress is a research hypothesis, not an established clinical effect.
